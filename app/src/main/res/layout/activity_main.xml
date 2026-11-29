@@ -1,0 +1,51 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" tools:context=".MainActivity">
+    <!-- Image de fond -->
+    <ImageView android:id="@+id/imgFond" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="Page de garde" android:scaleType="centerCrop" android:src="@drawable/page_de_garde" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- Barre du haut -->
+    <LinearLayout android:id="@+id/barreHaut" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="#CC0A1A8C" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <ImageButton android:id="@+id/btnEteindre" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@android:drawable/ic_lock_power_off" android:contentDescription="Éteindre"/>
+        <!-- Espace flexible -->
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+        <TextView android:id="@+id/txtNomUtilisateur" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textColor="#32D43C" android:textSize="16sp" android:textStyle="bold" android:layout_marginEnd="12dp" android:visibility="gone"/>
+        <TextView android:id="@+id/txtVies" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="❤ ❤ ❤" android:textColor="#EE0A1E" android:textSize="20sp" android:layout_marginEnd="12dp"/>
+        <ImageButton android:id="@+id/btnParametres" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@android:drawable/ic_menu_preferences" android:contentDescription="Paramètres" app:tint="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Bouton Progression et Records -->
+    <Button
+        android:id="@+id/btnProgressRecords"
+        android:layout_width="0dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="16dp"
+        android:text="🏆 PROGRESSION &amp; RECORDS"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF9800"
+        app:layout_constraintBottom_toTopOf="@id/barreBas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Bouton secret Administrateur (petit et discret en bas à droite) -->
+    <ImageButton
+        android:id="@+id/btnAdminSecret"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_margin="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_lock_lock"
+        android:contentDescription="Admin"
+        android:alpha="0.3"
+        app:tint="#88FFFFFF"
+        app:layout_constraintBottom_toTopOf="@id/btnProgressRecords"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Barre du bas : boutons Login / Sign in -->
+    <LinearLayout android:id="@+id/barreBas" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="16dp" android:background="#CC0A1A8C" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <Button android:id="@+id/btnLogin" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginEnd="8dp" android:text="LOGIN" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#32D43C"/>
+        <Button android:id="@+id/btnSignIn" android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1" android:layout_marginStart="8dp" android:text="SIGN IN" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#3B6EFF"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,28 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" tools:context=".LoginActivity">
+    <!--  Image de fond  -->
+    <ImageView android:id="@+id/imgFondLogin" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="Background" android:scaleType="centerCrop" android:src="@drawable/page_de_garde" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"/>
+    <!--  Overlay sombre pour lisibilité  -->
+    <View android:layout_width="0dp" android:layout_height="0dp" android:background="#88000000" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"/>
+    <!--  Barre du haut avec bouton retour  -->
+    <LinearLayout android:id="@+id/barreHautLogin" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:background="#CC0A1A8C" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <ImageButton android:id="@+id/btnRetour" android:layout_width="40dp" android:layout_height="40dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@android:drawable/ic_menu_revert" android:contentDescription="Back" app:tint="#FFFFFF"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="LOG IN" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <!--  Formulaire de connexion  -->
+    <androidx.cardview.widget.CardView android:id="@+id/cardLogin" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginHorizontal="24dp" app:cardCornerRadius="16dp" app:cardElevation="8dp" app:cardBackgroundColor="#CC0A1A8C" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/barreHautLogin">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:text="Log in to Quiz" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="4dp" android:layout_marginBottom="24dp" android:text="Enter your credentials to continue" android:textColor="#D0D0D0" android:textSize="14sp"/>
+            <!--  Champ Identifiant / Email  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Username or Email" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etIdentifiant" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="6dp" android:layout_marginBottom="16dp" android:background="@android:drawable/editbox_background" android:hint="Ex: player123" android:inputType="textEmailAddress" android:paddingHorizontal="12dp" android:textColor="#000000" android:textSize="16sp"/>
+            <!--  Champ Mot de passe  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Password" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etMotDePasse" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="6dp" android:layout_marginBottom="24dp" android:background="@android:drawable/editbox_background" android:hint="••••••••" android:inputType="textPassword" android:paddingHorizontal="12dp" android:textColor="#000000" android:textSize="16sp"/>
+            <!--  Bouton Se connecter  -->
+            <Button android:id="@+id/btnSeConnecter" android:layout_width="match_parent" android:layout_height="54dp" android:text="LOG IN" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#32D43C"/>
+            <!--  Lien vers Inscription  -->
+            <TextView android:id="@+id/tvSInscrire" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:text="Don't have an account? Sign up" android:textColor="#FFFFFF" android:textSize="14sp" android:padding="8dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
